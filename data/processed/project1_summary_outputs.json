@@ -1,0 +1,174 @@
+{
+  "as_of_date": "2026-12-08",
+  "market_price": 2693.0,
+  "wacc": 0.12806380179845409,
+  "cost_of_equity": 0.1288362259507576,
+  "selected_beta": 0.7815851122988364,
+  "relevered_beta": 0.7589702245976727,
+  "base_intrinsic_gordon": 2498.6883533263845,
+  "base_intrinsic_exit_mult": 3134.377573618349,
+  "base_intrinsic_blended": 2816.5329634723666,
+  "bear_intrinsic_gordon": 1853.3523362260419,
+  "bull_intrinsic_gordon": 3041.312023563708,
+  "base_tv_pct_of_ev_gordon": 0.7083145005168734,
+  "reverse_dcf_implied_cagr": 0.08437926293523966,
+  "monte_carlo": {
+    "mean": 2461.2060500351176,
+    "std": 280.815365288468,
+    "p05": 2043.180677353908,
+    "p10": 2121.7001753488485,
+    "p25": 2264.2761486003355,
+    "p50_median": 2437.9746024208935,
+    "p75": 2629.1435817631736,
+    "p90": 2827.190479989091,
+    "p95": 2971.157236000293,
+    "prob_above_market_price": 0.1905,
+    "market_price": 2693.0
+  },
+  "monte_carlo_realised_spearman": {
+    "rev_growth_vs_ebit_margin": 0.38767783666877836,
+    "wacc_vs_terminal_g": 0.23508075566280756
+  },
+  "monte_carlo_rejection_rate_pct": 0.0,
+  "tx_dcf": {
+    "stub_year_fraction": 0.3095890410958904,
+    "intrinsic_ev_xnpv": 1028779.1355914879,
+    "intrinsic_price_xnpv": 2942.1274580345703,
+    "implied_xirr": 0.1548953566457729
+  },
+  "excel_validation": {
+    "workbook_path": "outputs\\TCS_Equity_Research_DCF_Model.xlsx",
+    "layer1_status": "PASS",
+    "formula_cells_count": 891,
+    "defined_names_count": 0,
+    "partial_input_suspects": [
+      "Model!E7: =E8/D8-1",
+      "Model!F7: =F8/E8-1",
+      "Model!G7: =G8/F8-1",
+      "Model!H7: =H8/G8-1",
+      "Model!J32: =(I30/Inputs!$D$14)*1",
+      "Model!K32: =(I30/Inputs!$D$14)*1",
+      "Model!L32: =(I30/Inputs!$D$14)*1",
+      "Model!M32: =(I30/Inputs!$D$14)*1",
+      "Model!K33: =(J30/Inputs!$D$14)*1",
+      "Model!L33: =(J30/Inputs!$D$14)*1",
+      "Model!M33: =(J30/Inputs!$D$14)*1",
+      "Model!L34: =(K30/Inputs!$D$14)*1",
+      "Model!M34: =(K30/Inputs!$D$14)*1",
+      "Model!M35: =(L30/Inputs!$D$14)*1",
+      "Model!I46: =I45*0.03",
+      "Model!J46: =J45*0.03",
+      "Model!K46: =K45*0.03",
+      "Model!L46: =L45*0.03",
+      "Model!M46: =M45*0.03",
+      "Model!D139: =D137/Inputs!$D$15-1"
+    ],
+    "syntax_issues": [],
+    "layer2_com_status": "PASS",
+    "com_error_cells": [],
+    "layer3_parity_status": "PASS",
+    "parity_checks": [
+      {
+        "metric": "WACC",
+        "location": "Inputs!D28",
+        "excel_cached_value": 0.12806380364204142,
+        "python_value": 0.12806380179845409,
+        "abs_diff": 1.8435873383459978e-09,
+        "tolerance": 0.0001,
+        "passed": true
+      },
+      {
+        "metric": "Cost_of_Equity",
+        "location": "Inputs!D24",
+        "excel_cached_value": 0.128836225155982,
+        "python_value": 0.1288362259507576,
+        "abs_diff": 7.947756064385914e-10,
+        "tolerance": 0.0001,
+        "passed": true
+      },
+      {
+        "metric": "Base_EV_Gordon",
+        "location": "Model!D130",
+        "excel_cached_value": 869576.4123315322,
+        "python_value": 869576.4331170191,
+        "abs_diff": 0.020785486907698214,
+        "tolerance": 1.0,
+        "passed": true
+      },
+      {
+        "metric": "Base_Equity_Value_Gordon",
+        "location": "Model!D135",
+        "excel_cached_value": 904050.4123315322,
+        "python_value": 904050.4331170191,
+        "abs_diff": 0.020785486907698214,
+        "tolerance": 1.0,
+        "passed": true
+      },
+      {
+        "metric": "Base_Intrinsic_Price_Gordon",
+        "location": "Model!D137",
+        "excel_cached_value": 2498.6882958777596,
+        "python_value": 2498.6883533263845,
+        "abs_diff": 5.7448624829703476e-05,
+        "tolerance": 0.05,
+        "passed": true
+      },
+      {
+        "metric": "Base_Intrinsic_Price_Blended",
+        "location": "Model!D138",
+        "excel_cached_value": 2816.5329235283953,
+        "python_value": 2816.5329634723666,
+        "abs_diff": 3.994397138740169e-05,
+        "tolerance": 0.05,
+        "passed": true
+      },
+      {
+        "metric": "FY31E_BS_Check",
+        "location": "Model!M111",
+        "excel_cached_value": 0.0,
+        "python_value": 0.0,
+        "abs_diff": 0.0,
+        "tolerance": 0.01,
+        "passed": true
+      },
+      {
+        "metric": "FY31E_Ending_Cash",
+        "location": "Model!M85",
+        "excel_cached_value": 87945.58655292279,
+        "python_value": 87945.58655292279,
+        "abs_diff": 0.0,
+        "tolerance": 1.5,
+        "passed": true
+      },
+      {
+        "metric": "Tx_DCF_XNPV_EV",
+        "location": "Transaction_DCF!C25",
+        "excel_cached_value": 1028779.1211135461,
+        "python_value": 1028779.1355914879,
+        "abs_diff": 0.014477941789664328,
+        "tolerance": 5.0,
+        "passed": true
+      },
+      {
+        "metric": "Tx_DCF_XIRR",
+        "location": "Transaction_DCF!C30",
+        "excel_cached_value": 0.15489535927772521,
+        "python_value": 0.1548953566457729,
+        "abs_diff": 2.631952322751374e-09,
+        "tolerance": 0.0001,
+        "passed": true
+      }
+    ],
+    "notes": "Evaluated via Microsoft Excel COM 16.0"
+  },
+  "charts": {
+    "historical_revenue_margins": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\historical_revenue_margins.png",
+    "segment_and_geo_mix": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\segment_and_geo_mix.png",
+    "football_field": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\football_field.png",
+    "sensitivity_heatmap": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\sensitivity_heatmap.png",
+    "tornado_sensitivity": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\tornado_sensitivity.png",
+    "monte_carlo_distribution": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\monte_carlo_distribution.png"
+  },
+  "excel_path": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\TCS_Equity_Research_DCF_Model.xlsx",
+  "pdf_path": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\TCS_Equity_Research_DCF_Report.pdf"
+}
