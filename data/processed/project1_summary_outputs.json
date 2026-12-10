@@ -162,13 +162,13 @@
     "notes": "Evaluated via Microsoft Excel COM 16.0"
   },
   "charts": {
-    "historical_revenue_margins": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\historical_revenue_margins.png",
-    "segment_and_geo_mix": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\segment_and_geo_mix.png",
-    "football_field": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\football_field.png",
-    "sensitivity_heatmap": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\sensitivity_heatmap.png",
-    "tornado_sensitivity": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\tornado_sensitivity.png",
-    "monte_carlo_distribution": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\monte_carlo_distribution.png"
+    "historical_revenue_margins": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\historical_revenue_margins.png",
+    "segment_and_geo_mix": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\segment_and_geo_mix.png",
+    "football_field": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\football_field.png",
+    "sensitivity_heatmap": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\sensitivity_heatmap.png",
+    "tornado_sensitivity": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\tornado_sensitivity.png",
+    "monte_carlo_distribution": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\charts\\monte_carlo_distribution.png"
   },
-  "excel_path": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\TCS_Equity_Research_DCF_Model.xlsx",
-  "pdf_path": "C:\\Users\\ankit\\.gemini\\antigravity\\scratch\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\TCS_Equity_Research_DCF_Report.pdf"
+  "excel_path": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\TCS_Equity_Research_DCF_Model.xlsx",
+  "pdf_path": "C:\\Users\\ankit\\OneDrive\\Documents\\Finance-Analytics-Portfolio\\Project-1-Equity-Research-DCF\\outputs\\TCS_Equity_Research_DCF_Report.pdf"
 }
