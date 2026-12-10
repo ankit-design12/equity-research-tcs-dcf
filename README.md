@@ -1,5 +1,9 @@
 # Project 1 — Integrated Equity Research, Financial Modelling & DCF Valuation (TCS)
 
+[![pytest](https://img.shields.io/badge/pytest-12_passed-success.svg)](./tests/) ![Python 3.14](https://img.shields.io/badge/Python-3.14-blue.svg) ![Excel COM Verified](https://img.shields.io/badge/Excel_COM-891_Formulas_PASS-success.svg)
+
+**Quick Links:** [PDF Equity Research Report](./outputs/TCS_Equity_Research_DCF_Report.pdf) · [Excel 3-Statement + DCF Model](./outputs/TCS_Equity_Research_DCF_Model.xlsx) · [Methodology](./docs/methodology.md) · [Interview Prep (22 Q&As)](./docs/interview_prep.md) · [Validation Report](./docs/validation_report.md)
+
 > **Educational Disclaimer:** Strictly an educational financial modelling and equity-research portfolio project using Consolidated Ind AS disclosures. Does **not** constitute investment advice or a buy/sell/hold recommendation.
 
 ## Objective
@@ -64,3 +68,16 @@ python -m venv .venv
 - **PDF Research Report**: `outputs/TCS_Equity_Research_DCF_Report.pdf`
 - **Tests**: `12 passed in 5.20s` (`pytest -v tests/`).
 - **Limitations**: Gordon Growth TV exceeds `70%` of Base EV; peer M&A transactions without public EBITDA disclosures are marked `NOT FOUND`; Monte Carlo outputs depend entirely on documented assumptions.
+
+
+## Key Visualizations
+| Valuation Football Field | Monte Carlo Distribution (`N = 10,000`) |
+|---|---|
+| ![Football Field Valuation](outputs/charts/football_field.png) | ![Monte Carlo Valuation](outputs/charts/monte_carlo_distribution.png) |
+
+## Complete 5-Project Finance Portfolio
+- [1. TCS Equity Research & DCF Valuation](https://github.com/ankit-design12/equity-research-tcs-dcf) *(Current Repo)*
+- [2. Indian Mainboard IPO Listing Reality Checker](https://github.com/ankit-design12/ipo-listing-reality-checker)
+- [3. Mutual Fund Risk, Return & Overlap Analytics](https://github.com/ankit-design12/mutual-fund-risk-overlap-analytics)
+- [4. Forensic Accounting Red-Flag Screener](https://github.com/ankit-design12/forensic-accounting-red-flag-screener)
+- [5. Apparel E-Commerce FP&A Model](https://github.com/ankit-design12/ecommerce-fpa-profitability-model)
